@@ -1,0 +1,16 @@
+{
+    "name": "Baghchal.AI",
+    "rootNamespace": "Baghchal.AI",
+    "references": [
+        "Baghchal.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

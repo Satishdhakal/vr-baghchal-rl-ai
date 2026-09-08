@@ -1,0 +1,19 @@
+{
+    "name": "Baghchal.Unity",
+    "rootNamespace": "Baghchal.Unity",
+    "references": [
+        "Baghchal.Core",
+        "Baghchal.AI",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.CoreUtils",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": []
+}
