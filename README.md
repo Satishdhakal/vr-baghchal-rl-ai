@@ -88,11 +88,10 @@ The game features:
 
 ## Screenshots and Demo
 
-Add screenshots and a gameplay video here.
+<img width="725" height="406" alt="image" src="https://github.com/user-attachments/assets/aeddbae1-f5be-495e-ae28-84083dd05090" />
+<img width="722" height="408" alt="image" src="https://github.com/user-attachments/assets/c729652e-04d9-496f-88ec-e87b9cd13b32" />
+<img width="729" height="418" alt="image" src="https://github.com/user-attachments/assets/c84ea68d-ae2c-4625-bfcd-7872dcbc6c87" />
 
-<!-- Example:
-![Baghchal VR gameplay](docs/images/gameplay.png)
--->
 
 ## Installation
 
