@@ -1,137 +1,126 @@
 
-Baghchal VR 🐅
+# Baghchal VR 
 
-An AlphaZero-inspired Mixed Reality implementation of Baghchal, the
-traditional Nepali strategy board game, built with Unity for Meta Quest
-3S.
-Overview
+**An AlphaZero-inspired Mixed Reality implementation of Baghchal, the traditional Nepali strategy board game, built with Unity for Meta Quest 3S.**
 
-Baghchal VR brings the traditional Nepali strategy board game into Mixed
-Reality (MR), allowing players to experience the game on a virtual board
-placed within their physical environment.
+## Overview
 
-The project combines Mixed Reality development with Artificial
-Intelligence. It features an AI opponent based on the AlphaZero
-approach, combining deep neural networks, Reinforcement Learning,
-self-play, and Monte Carlo Tree Search (MCTS) to learn and make
-strategic decisions.
+Baghchal VR brings the traditional Nepali strategy board game into Mixed Reality (MR), allowing players to experience the game on a virtual board placed within their physical environment.
 
-The goal is to preserve and modernize a traditional Nepali game while
-exploring the intersection of spatial computing and modern AI
-techniques.
-Features
-🥽 Mixed Reality Gameplay
+The project combines Mixed Reality development with Artificial Intelligence. It features an AI opponent based on the AlphaZero approach, combining deep neural networks, Reinforcement Learning, self-play, and Monte Carlo Tree Search (MCTS) to learn and make strategic decisions.
 
-    Passthrough-based Mixed Reality experience.
-    Virtual Baghchal board integrated into the physical environment.
-    Spatial board placement and interaction.
-    Designed for standalone Meta Quest 3S.
+The goal is to preserve and modernize a traditional Nepali game while exploring the intersection of spatial computing and modern AI techniques.
 
-🧠 AlphaZero-Inspired AI
+## Features
 
-    Deep neural network-based game evaluation.
-    Reinforcement Learning through self-play.
-    Monte Carlo Tree Search for move exploration and decision-making.
-    AI gameplay for both Tiger and Goat players.
+### Mixed Reality Gameplay
+- Passthrough-based Mixed Reality experience.
+- Virtual Baghchal board integrated into the physical environment.
+- Spatial board placement and interaction.
+- Designed for standalone Meta Quest 3S.
 
-🎮 Complete Baghchal Implementation
+### AlphaZero-Inspired AI
+- Deep neural network-based game evaluation.
+- Reinforcement Learning through self-play.
+- Monte Carlo Tree Search for move exploration and decision-making.
+- AI gameplay for both Tiger and Goat players.
 
-    Complete implementation of traditional Baghchal rules.
-    Tiger and Goat movement mechanics.
-    Piece placement and capture mechanics.
-    Turn management and win-condition detection.
-    Interactive VR gameplay.
+### Complete Baghchal Implementation
+- Complete implementation of traditional Baghchal rules.
+- Tiger and Goat movement mechanics.
+- Piece placement and capture mechanics.
+- Turn management and win-condition detection.
+- Interactive VR gameplay.
 
-Artificial Intelligence Architecture
+## Artificial Intelligence Architecture
 
 The AI opponent follows an AlphaZero-inspired approach.
 
-Instead of relying entirely on handcrafted strategies, the agent
-improves its gameplay through self-play and neural network training.
+Instead of relying entirely on handcrafted strategies, the agent improves its gameplay through self-play and neural network training.
 
 The architecture combines three main components:
 
-1. Deep Neural Network
+**1. Deep Neural Network**
 
-The neural network learns to evaluate game positions and estimate
-promising moves through policy and value predictions.
+The neural network learns to evaluate game positions and estimate promising moves through policy and value predictions.
 
-2. Monte Carlo Tree Search (MCTS)
+**2. Monte Carlo Tree Search (MCTS)**
 
-MCTS explores possible future game states using the neural network's
-predictions to guide search and evaluate candidate moves.
+MCTS explores possible future game states using the neural network's predictions to guide search and evaluate candidate moves.
 
-3. Self-Play Reinforcement Learning
+**3. Self-Play Reinforcement Learning**
 
-The agent plays games against itself, generating experience that is used
-to improve the neural network over successive training iterations.
+The agent plays games against itself, generating experience that is used to improve the neural network over successive training iterations.
 
-This creates an iterative learning process where the AI progressively
-develops stronger strategies.
-Technology Stack
+This creates an iterative learning process where the AI progressively develops stronger strategies.
 
-Technology Purpose
+## Technology Stack
 
-Unity VR/MR game development
-C# Game logic and interactions
-Meta XR SDK Meta Quest integration
-OpenXR XR platform support
-Passthrough API Mixed Reality functionality
-Deep Neural Networks Game policy and position evaluation
-Reinforcement Learning AI training through self-play
-Monte Carlo Tree Search Strategic game search
-Meta Quest 3S Target hardware
-Game Description
+| Technology | Purpose |
+|---|---|
+| Unity | VR/MR game development |
+| C# | Game logic and interactions |
+| Meta XR SDK | Meta Quest integration |
+| OpenXR | XR platform support |
+| Passthrough API | Mixed Reality functionality |
+| Deep Neural Networks | Game policy and position evaluation |
+| Reinforcement Learning | AI training through self-play |
+| Monte Carlo Tree Search | Strategic game search |
+| Meta Quest 3S | Target hardware |
 
-Baghchal, also known as the Tigers and Goats game, is a traditional
-two-player asymmetric strategy game from Nepal.
+## Game Description
 
-The game features: - 4 Tigers: Attempt to capture goats. - 20
-Goats: Attempt to immobilize the tigers.
-Rules
+Baghchal, also known as the Tigers and Goats game, is a traditional two-player asymmetric strategy game from Nepal.
 
-    The game starts with four tigers positioned at the corners of the
-    board.
-    The goat player places 20 goats onto the board.
-    Tigers can move along connected lines.
-    Tigers capture goats by jumping over them into an empty connected
-    position.
-    Once all goats have been placed, goats can also move.
-    Tigers win by capturing five goats.
-    Goats win by immobilizing all four tigers.
+The game features:
+- **4 Tigers:** Attempt to capture goats.
+- **20 Goats:** Attempt to immobilize the tigers.
 
-Screenshots and Demo
+### Rules
+
+1. The game starts with four tigers positioned at the corners of the board.
+2. The goat player places 20 goats onto the board.
+3. Tigers can move along connected lines.
+4. Tigers capture goats by jumping over them into an empty connected position.
+5. Once all goats have been placed, goats can also move.
+6. Tigers win by capturing five goats.
+7. Goats win by immobilizing all four tigers.
+
+## Screenshots and Demo
 
 Add screenshots and a gameplay video here.
+
 <!-- Example:
 ![Baghchal VR gameplay](docs/images/gameplay.png)
 -->
-Installation
-Requirements
 
-    Unity (compatible project version)
-    Meta Quest 3S
-    Meta XR SDK
-    Android Build Support for Unity
+## Installation
 
-Setup
+### Requirements
+- Unity (compatible project version)
+- Meta Quest 3S
+- Meta XR SDK
+- Android Build Support for Unity
 
-    Clone this repository.
-    Open the project using Unity Hub.
-    Install or configure the required Meta XR packages.
-    Configure the Android build settings.
-    Connect your Meta Quest 3S.
-    Build and deploy the application.
+### Setup
 
-Project Status
+1. Clone this repository.
+2. Open the project using Unity Hub.
+3. Install or configure the required Meta XR packages.
+4. Configure the Android build settings.
+5. Connect your Meta Quest 3S.
+6. Build and deploy the application.
 
-Completed
+## Project Status
 
-The core Mixed Reality gameplay, Baghchal game mechanics, and
-AlphaZero-inspired AI opponent have been implemented.
-License
+**Completed**
+
+The core Mixed Reality gameplay, Baghchal game mechanics, and AlphaZero-inspired AI opponent have been implemented.
+
+## License
 
 See the repository's license file for usage and distribution terms.
 
-Developed to bring a traditional Nepali strategy game into Mixed Reality
-while exploring modern Artificial Intelligence. 🇳🇵
+---
+
+Developed to bring a traditional Nepali strategy game into Mixed Reality while exploring modern Artificial Intelligence. 🇳🇵
